@@ -25,7 +25,16 @@
 :root{color-scheme:light}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
+/* Página fixa no mobile: nada pode ultrapassar a largura do viewport.
+   overflow-x:clip (em vez de hidden) impede a rolagem horizontal sem
+   transformar html/body em contêiner de rolagem, o que quebraria o
+   position:sticky da navegação de dias. */
+html,body{overflow-x:clip}
+@supports not (overflow:clip){html,body{overflow-x:hidden}}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;line-height:1.55;font-size:16px}
+/* Itens de grid/flex podem encolher abaixo do tamanho do conteúdo,
+   para que textos longos quebrem de linha em vez de estourar a tela */
+.facts>*,.food-grid>*,.checks>*,.dist>*,.timeline li>*,.dist-row>*{min-width:0}
 h1,h2,h3{font-family:"Bricolage Grotesque","Public Sans",sans-serif;line-height:1.08;margin:0}
 img{display:block;max-width:100%}
 a{color:var(--teal);font-weight:600}
@@ -102,7 +111,7 @@ section{margin-top:30px}
 .food-grid{display:grid;gap:10px}
 .food-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
 .food-card h4{margin:0;font-size:1.02rem;font-family:"Bricolage Grotesque","Public Sans",sans-serif;line-height:1.15}
-.food-card h4 span{color:var(--teal);font-weight:700;font-size:.86rem;white-space:nowrap}
+.food-card h4 span{color:var(--teal);font-weight:700;font-size:.86rem}
 .food-card p{margin:6px 0 0;font-size:.94rem}
 .food-card p.meta{color:var(--muted);font-size:.88rem}
 .food-card p.meta b{color:var(--ink)}
