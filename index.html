@@ -51,6 +51,18 @@ a{color:var(--teal);font-weight:600}
 .countdown{margin-top:14px;display:inline-block;background:var(--chip);border-radius:999px;padding:8px 14px;font-weight:700;font-size:.92rem}
 .countdown b{color:var(--teal-dark);font-variant-numeric:tabular-nums}
 
+/* SUMMARY */
+.summary{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+.summary h2{font-size:1.25rem;font-weight:800;margin-bottom:12px}
+.summary ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.summary li{display:flex;gap:10px;align-items:baseline;font-size:.97rem;line-height:1.5}
+.summary li strong{flex:0 0 auto;background:var(--teal);color:#fff;font-weight:800;font-size:.82rem;padding:4px 10px;border-radius:999px;letter-spacing:.02em;white-space:nowrap}
+.summary li a{flex:0 0 auto;text-decoration:none}
+.summary li a:hover strong,.summary li a:focus-visible strong{background:var(--teal-dark)}
+.summary li span{color:var(--ink)}
+[id]{scroll-margin-top:84px}
+@media (min-width:760px){.summary{padding:24px 28px}.summary h2{font-size:1.35rem}}
+
 /* FACT STRIP */
 .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px}
 .fact{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:13px 14px}
@@ -154,6 +166,18 @@ footer p{margin:0 0 8px}
     </div>
   </div>
 
+  <!-- SUMMARY -->
+  <section class="summary" id="resumo" aria-label="Resumo dos dias">
+    <h2>Resumo dos dias</h2>
+    <ul>
+      <li><a href="#dia31"><strong>31/12</strong></a><span>Maceió (Ponta Verde e Pajuçara, com base no Lopana) e Réveillon Celebration à noite.</span></li>
+      <li><a href="#dia01"><strong>01/01</strong></a><span>Praia do Francês e Praia do Gunga, com pôr do sol no Gunga.</span></li>
+      <li><a href="#dia02"><strong>02/01</strong></a><span>Maragogi — piscinas naturais e praias, dia inteiro.</span></li>
+      <li><a href="#dia03"><strong>03/01</strong></a><span>São Miguel dos Milagres (piscinas naturais do Patacho) e passeio de buggy no Carro Quebrado.</span></li>
+      <li><a href="#volta"><strong>04/01</strong></a><span>Retorno: voo G3 2081 às 04h10.</span></li>
+    </ul>
+  </section>
+
   <!-- FACTS -->
   <div class="facts" aria-label="Resumo da viagem">
     <div class="fact"><small>Grupo</small><strong>8 pessoas · 2 carros alugados</strong></div>
@@ -166,57 +190,28 @@ footer p{margin:0 0 8px}
     <div class="fact"><small>Ingressos da virada</small><strong>8× Arena Happiness · R$ 5.942,27</strong><br><span style="font-weight:400;font-size:.88rem">Pedido #10202415 · nºs 260041737 a 260041744</span></div>
   </div>
 
-  <!-- TICKETS -->
-  <div class="alert" role="note" style="background:var(--surface);border-color:var(--teal)">
-    <h2 style="color:var(--teal-dark)">🎟️ Ingressos confirmados — Arena Happiness</h2>
-    <p>Os 8 ingressos são do setor <strong>Arena Happiness</strong> do Réveillon Celebration 2027, na Praia de Jacarecica.</p>
-    <p><strong>Endereço do Réveillon:</strong> Praia de Jacarecica, Maceió — AL — <a href="https://maps.app.goo.gl/RHYaQ2r6JJEkGMK59" target="_blank" rel="noopener">Ver no Google Maps</a></p>
-    <p><strong>Pedido:</strong> #10202415. <strong>Números dos ingressos:</strong> 260041737 a 260041744. <strong>Valor total:</strong> R$ 5.942,27 pelos 8 ingressos.</p>
-    <p>A entrada na festa é pelo QR Code gerado no app <strong>BaladAPP</strong>. Recomenda-se deixar o QR Code preparado no celular antes da saída, para facilitar o acesso ao evento. O horário de abertura dos portões pode ser conferido no aplicativo no dia 31/12.</p>
-  </div>
-
-  <!-- FLIGHTS -->
-  <div class="alert" role="note" id="voos" style="background:var(--surface);border-color:var(--teal)">
-    <h2 style="color:var(--teal-dark)">✈️ Voos confirmados</h2>
-    <p><strong>Ida — voo G3 9126:</strong> Galeão, Rio de Janeiro (GIG), <strong>qua 30/12/2026 às 23h55</strong> → Maceió (MCZ), <strong>qui 31/12 às 02h35</strong>. A manhã do dia 31 será dedicada à orla de Maceió, até o check-in das 14h na pousada.</p>
-    <p><strong>Volta — voo G3 2081:</strong> Maceió (MCZ), <strong>seg 04/01/2027 às 04h10</strong> → Galeão (GIG) às <strong>06h50</strong>. A saída da pousada está prevista para por volta da 01h (ver <a href="#volta">a volta</a>).</p>
-  </div>
-
-  <!-- CARS -->
-  <div class="alert" role="note" id="carros" style="background:var(--surface);border-color:var(--teal)">
-    <h2 style="color:var(--teal-dark)">🚗 Carros — 2 reservas na Movida, retirada no MCZ</h2>
-    <p>São <strong>2 carros reservados</strong> para o grupo, os dois no mesmo padrão abaixo:</p>
-    <p><strong>Grupo H — SUV compacto automático:</strong> <strong>Fiat Pulse 1.3, Renault Kardian 1.0 Turbo ou similar</strong>. Locação com carbono neutralizado (Carbon Free).</p>
-    <p><strong>A locação:</strong> 4 diárias, com KM livre e proteção completa incluída.</p>
-    <p><strong>Valores:</strong> R$ 1.467,03 por carro. <strong>Total pelos 2 carros:</strong> R$ 2.934,06.</p>
-    <p><strong>Retirada confirmada:</strong> Aeroporto de Maceió, BR 104, 0 — Maceió — AL, em <strong>31/12/2026 às 02:30</strong>. Observação: o horário de retirada está marcado para as 02h30, antes do pouso do voo G3 9126, previsto para as 02h35 — o pedido de alteração do horário junto à Movida permanece pendente.</p>
-    <p><strong>Devolução confirmada:</strong> no mesmo local — Aeroporto de Maceió, BR 104, 0 — Maceió — AL, em <strong>04/01/2027 às 02:30</strong>, antes do voo G3 2081 das 04h10.</p>
-  </div>
-
   <!-- ALERT -->
-  <div class="alert" role="note" style="background:var(--surface);border-color:var(--teal)">
+  <div class="alert" role="note" id="pousada" style="background:var(--surface);border-color:var(--teal)">
     <h2 style="color:var(--teal-dark)">🏡 Pousada — Praia de Tabuba, Barra de Santo Antônio</h2>
     <p>A base do grupo localiza-se na Praia de Tabuba, em Barra de Santo Antônio, com check-in no dia 31/12 às 14h.</p>
     <p><strong>Endereço:</strong> <a href="https://www.google.com/maps/search/?api=1&query=R.+Projetada+Dez%2C+6+-+Praia+de+Tabuba%2C+Barra+de+Santo+Ant%C3%B4nio+-+AL%2C+57925-000" target="_blank" rel="noopener">R. Projetada Dez, 6 — Praia de Tabuba, Barra de Santo Antônio — AL, 57925-000</a>.</p>
     <p>Para referência do grupo: <a href="https://www.google.com/maps/search/?api=1&query=R.+Projetada+Dez%2C+6+-+Praia+de+Tabuba%2C+Barra+de+Santo+Ant%C3%B4nio+-+AL%2C+57925-000" target="_blank" rel="noopener">Ver a pousada no Google Maps</a>. Todas as distâncias e os tempos de deslocamento indicados neste roteiro foram calculados a partir desse endereço.</p>
   </div>
 
-  <div class="alert" role="note">
-    <h2>Retorno da festa de Réveillon</h2>
-    <p>O Réveillon Celebration localiza-se na Praia de Jacarecica, a cerca de 35 min da pousada, na Praia de Tabuba, e o setor do grupo, <strong>Arena Happiness</strong>, oferece open bar e open food. <strong>Endereço:</strong> Praia de Jacarecica, Maceió — AL — <a href="https://maps.app.goo.gl/RHYaQ2r6JJEkGMK59" target="_blank" rel="noopener">Ver no Google Maps</a>. Recomenda-se que o grupo defina, ainda durante o dia 31, o horário e o ponto de encontro para o retorno da festa, de modo que todos retornem em conjunto.</p>
-    <p>Detalhes e portões de cada setor no <a href="https://reveilloncelebration.com.br/" target="_blank" rel="noopener">site oficial do Réveillon Celebration</a>.</p>
-  </div>
-
   <!-- DAY NAV -->
-  <nav class="daynav" aria-label="Ir para o dia">
-    <a href="#voos">Voos Gol</a>
-    <a href="#carros">Carros Movida</a>
+  <nav class="daynav" aria-label="Navegação da página">
+    <a href="#resumo">Resumo</a>
+    <a href="#pousada">Pousada</a>
     <a href="#dia31">Qui · 31/12</a>
     <a href="#dia01">Sex · 01/01</a>
     <a href="#dia02">Sáb · 02/01</a>
     <a href="#dia03">Dom · 03/01</a>
     <a href="#volta">Volta · 04/01</a>
     <a href="#distancias">Distâncias</a>
+    <a href="#ingressos">Ingressos</a>
+    <a href="#voos">Voos Gol</a>
+    <a href="#carros">Carros Movida</a>
+    <a href="#retorno">Retorno da festa</a>
     <a href="#comer">Onde comer</a>
     <a href="#reservar">Reservar e confirmar</a>
   </nav>
@@ -353,6 +348,39 @@ footer p{margin:0 0 8px}
       <a href="https://www.google.com/maps/search/?api=1&query=Praia+do+Gunga+Roteiro+AL" target="_blank" rel="noopener">Gunga</a>
     </p>
   </section>
+
+  <!-- TICKETS -->
+  <div class="alert" role="note" id="ingressos" style="background:var(--surface);border-color:var(--teal)">
+    <h2 style="color:var(--teal-dark)">🎟️ Ingressos confirmados — Arena Happiness</h2>
+    <p>Os 8 ingressos são do setor <strong>Arena Happiness</strong> do Réveillon Celebration 2027, na Praia de Jacarecica.</p>
+    <p><strong>Endereço do Réveillon:</strong> Praia de Jacarecica, Maceió — AL — <a href="https://maps.app.goo.gl/RHYaQ2r6JJEkGMK59" target="_blank" rel="noopener">Ver no Google Maps</a></p>
+    <p><strong>Pedido:</strong> #10202415. <strong>Números dos ingressos:</strong> 260041737 a 260041744. <strong>Valor total:</strong> R$ 5.942,27 pelos 8 ingressos.</p>
+    <p>A entrada na festa é pelo QR Code gerado no app <strong>BaladAPP</strong>. Recomenda-se deixar o QR Code preparado no celular antes da saída, para facilitar o acesso ao evento. O horário de abertura dos portões pode ser conferido no aplicativo no dia 31/12.</p>
+  </div>
+
+  <!-- FLIGHTS -->
+  <div class="alert" role="note" id="voos" style="background:var(--surface);border-color:var(--teal)">
+    <h2 style="color:var(--teal-dark)">✈️ Voos confirmados</h2>
+    <p><strong>Ida — voo G3 9126:</strong> Galeão, Rio de Janeiro (GIG), <strong>qua 30/12/2026 às 23h55</strong> → Maceió (MCZ), <strong>qui 31/12 às 02h35</strong>. A manhã do dia 31 será dedicada à orla de Maceió, até o check-in das 14h na pousada.</p>
+    <p><strong>Volta — voo G3 2081:</strong> Maceió (MCZ), <strong>seg 04/01/2027 às 04h10</strong> → Galeão (GIG) às <strong>06h50</strong>. A saída da pousada está prevista para por volta da 01h (ver <a href="#volta">a volta</a>).</p>
+  </div>
+
+  <!-- CARS -->
+  <div class="alert" role="note" id="carros" style="background:var(--surface);border-color:var(--teal)">
+    <h2 style="color:var(--teal-dark)">🚗 Carros — 2 reservas na Movida, retirada no MCZ</h2>
+    <p>São <strong>2 carros reservados</strong> para o grupo, os dois no mesmo padrão abaixo:</p>
+    <p><strong>Grupo H — SUV compacto automático:</strong> <strong>Fiat Pulse 1.3, Renault Kardian 1.0 Turbo ou similar</strong>. Locação com carbono neutralizado (Carbon Free).</p>
+    <p><strong>A locação:</strong> 4 diárias, com KM livre e proteção completa incluída.</p>
+    <p><strong>Valores:</strong> R$ 1.467,03 por carro. <strong>Total pelos 2 carros:</strong> R$ 2.934,06.</p>
+    <p><strong>Retirada confirmada:</strong> Aeroporto de Maceió, BR 104, 0 — Maceió — AL, em <strong>31/12/2026 às 02:30</strong>. Observação: o horário de retirada está marcado para as 02h30, antes do pouso do voo G3 9126, previsto para as 02h35 — o pedido de alteração do horário junto à Movida permanece pendente.</p>
+    <p><strong>Devolução confirmada:</strong> no mesmo local — Aeroporto de Maceió, BR 104, 0 — Maceió — AL, em <strong>04/01/2027 às 02:30</strong>, antes do voo G3 2081 das 04h10.</p>
+  </div>
+
+  <div class="alert" role="note" id="retorno">
+    <h2>Retorno da festa de Réveillon</h2>
+    <p>O Réveillon Celebration localiza-se na Praia de Jacarecica, a cerca de 35 min da pousada, na Praia de Tabuba, e o setor do grupo, <strong>Arena Happiness</strong>, oferece open bar e open food. <strong>Endereço:</strong> Praia de Jacarecica, Maceió — AL — <a href="https://maps.app.goo.gl/RHYaQ2r6JJEkGMK59" target="_blank" rel="noopener">Ver no Google Maps</a>. Recomenda-se que o grupo defina, ainda durante o dia 31, o horário e o ponto de encontro para o retorno da festa, de modo que todos retornem em conjunto.</p>
+    <p>Detalhes e portões de cada setor no <a href="https://reveilloncelebration.com.br/" target="_blank" rel="noopener">site oficial do Réveillon Celebration</a>.</p>
+  </div>
 
   <!-- FOOD -->
   <section id="comer">
