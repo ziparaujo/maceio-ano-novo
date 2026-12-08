@@ -82,6 +82,11 @@ a{color:var(--teal);font-weight:600}
 .daynav{position:sticky;top:0;z-index:20;background:var(--bg);padding:12px 0 10px;margin-top:26px;display:flex;gap:8px;flex-wrap:wrap}
 .daynav a{min-height:40px;display:inline-flex;align-items:center;padding:8px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.9rem;font-weight:700}
 .daynav a:hover{border-color:var(--teal);color:var(--teal)}
+@media (max-width:759px){
+  .daynav{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none;-ms-overflow-style:none;margin-left:-18px;margin-right:-18px;padding-left:18px;padding-right:18px}
+  .daynav::-webkit-scrollbar{display:none}
+  .daynav a{flex:0 0 auto;white-space:nowrap}
+}
 
 /* SECTIONS */
 section{margin-top:30px}
