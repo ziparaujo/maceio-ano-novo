@@ -53,7 +53,8 @@ a{color:var(--teal);font-weight:600}
 
 /* SUMMARY */
 .summary{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
-.summary h2{font-size:1.25rem;font-weight:800;margin-bottom:12px}
+.summary h2{font-size:1.25rem;font-weight:800;margin-bottom:6px}
+.summary-hint{margin:0 0 12px;color:var(--muted);font-size:.9rem}
 .summary ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .summary li{display:flex;gap:10px;align-items:baseline;font-size:.97rem;line-height:1.5}
 .summary li strong{flex:0 0 auto;background:var(--teal);color:#fff;font-weight:800;font-size:.82rem;padding:4px 10px;border-radius:999px;letter-spacing:.02em;white-space:nowrap}
@@ -62,6 +63,19 @@ a{color:var(--teal);font-weight:600}
 .summary li span{color:var(--ink)}
 [id]{scroll-margin-top:84px}
 @media (min-width:760px){.summary{padding:24px 28px}.summary h2{font-size:1.35rem}}
+
+/* TIDES */
+.tides{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+.tides h2{font-size:1.25rem;font-weight:800;margin-bottom:6px}
+.tides-intro{margin:0 0 14px;color:var(--muted);font-size:.95rem;max-width:68ch}
+.tide-grid{display:grid;gap:10px}
+.tide-card{background:var(--surface2);border-radius:14px;padding:14px 16px;min-width:0}
+.tide-top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:7px}
+.tide-top strong{font-size:.98rem}
+.tide-card p{margin:0;font-size:.94rem}
+.tide-card p + p{margin-top:6px}
+.tide-note{margin:14px 0 0;font-size:.92rem;color:var(--muted)}
+@media (min-width:760px){.tides{padding:24px 28px}.tides h2{font-size:1.35rem}.tide-grid{grid-template-columns:1fr 1fr}.tide-card:last-child{grid-column:1/-1}}
 
 /* FACT STRIP */
 .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px}
@@ -185,6 +199,7 @@ footer p{margin:0 0 8px}
   <!-- SUMMARY -->
   <section class="summary" id="resumo" aria-label="Resumo dos dias">
     <h2>Resumo dos dias</h2>
+    <p class="summary-hint">Toque ou clique em uma data para ser direcionado à seção detalhada do respectivo dia.</p>
     <ul>
       <li><a href="#dia31"><strong>31/12</strong></a><span>Maceió (Ponta Verde e Pajuçara, com base no Lopana) e Réveillon Celebration à noite.</span></li>
       <li><a href="#dia01"><strong>01/01</strong></a><span>Praia do Francês e Praia do Gunga, com pôr do sol no Gunga.</span></li>
@@ -192,6 +207,37 @@ footer p{margin:0 0 8px}
       <li><a href="#dia03"><strong>03/01</strong></a><span>São Miguel dos Milagres (piscinas naturais do Patacho) e tarde em aberto: buggy ou quadriciclo, em Milagres ou na Barra, ou resto do dia em Milagres — a decidir.</span></li>
       <li><a href="#volta"><strong>04/01</strong></a><span>Retorno: voo G3 2081 às 04h10.</span></li>
     </ul>
+  </section>
+
+  <!-- TIDES -->
+  <section class="tides" id="mares" aria-label="Marés baixas">
+    <h2>Marés baixas</h2>
+    <p class="tides-intro">Horários e alturas das marés baixas de cada dia da viagem, conforme a tábua de marés da Marinha para o Porto de Maceió, referência para todo o litoral do roteiro.</p>
+    <div class="tide-grid">
+      <article class="tide-card">
+        <div class="tide-top"><span class="date-badge">31/12</span><strong>Ponta Verde e Pajuçara · Ilha da Crôa e Paripueira</strong></div>
+        <p>Pela manhã, em Ponta Verde e na Pajuçara, a maré estará subindo durante a permanência do grupo na orla — a maré baixa ocorre às <strong>03h46 (0,59 m)</strong>.</p>
+        <p>À tarde, na Ilha da Crôa e em Paripueira, a maré baixa ocorre às <strong>16h02 (0,67 m)</strong>, com janela das piscinas naturais por volta das <strong>15h às 17h</strong>.</p>
+      </article>
+      <article class="tide-card">
+        <div class="tide-top"><span class="date-badge">01/01</span><strong>Praia do Francês e Praia do Gunga</strong></div>
+        <p>As marés baixas ocorrem às <strong>04h49 (0,66 m)</strong> e às <strong>17h12 (0,67 m)</strong>, sem maré baixa durante o dia. A Praia do Francês e a Praia do Gunga não dependem da maré, de modo que a programação do dia permanece inalterada.</p>
+      </article>
+      <article class="tide-card">
+        <div class="tide-top"><span class="date-badge">02/01</span><strong>Maragogi — piscinas naturais das Galés</strong></div>
+        <p>A maré baixa ocorre às <strong>06h01 (0,66 m)</strong>, com janela das piscinas naturais por volta das <strong>05h às 08h</strong>. Registra-se outra maré baixa às <strong>18h27 (0,62 m)</strong>.</p>
+      </article>
+      <article class="tide-card">
+        <div class="tide-top"><span class="date-badge">03/01</span><strong>São Miguel dos Milagres — piscinas naturais do Patacho</strong></div>
+        <p>A maré baixa ocorre às <strong>07h01 (0,61 m)</strong>, com janela das piscinas naturais por volta das <strong>06h às 09h</strong> e a maré subindo durante a manhã. Registra-se outra maré baixa às <strong>19h19 (0,53 m)</strong>.</p>
+        <p>À tarde, no Carro Quebrado, a visita é ao mirante e à praia, sem piscinas naturais.</p>
+      </article>
+      <article class="tide-card">
+        <div class="tide-top"><span class="date-badge">04/01</span><strong>Retorno</strong></div>
+        <p>A maré baixa ocorre às <strong>07h49 (0,54 m)</strong>, registrada apenas como referência, pois o voo de retorno é de madrugada.</p>
+      </article>
+    </div>
+    <p class="tide-note">As alturas previstas são de maré baixa moderada — o ideal para as piscinas naturais é até cerca de 0,30 m. Os passeios de barco operam na janela da maré baixa, e os horários podem variar alguns minutos conforme o local e as condições do mar.</p>
   </section>
 
   <!-- FACTS -->
@@ -217,6 +263,7 @@ footer p{margin:0 0 8px}
   <!-- DAY NAV -->
   <nav class="daynav" aria-label="Navegação da página">
     <a href="#resumo">Resumo</a>
+    <a href="#mares">Marés</a>
     <a href="#pousada">Pousada</a>
     <a href="#dia31">Qui · 31/12</a>
     <a href="#dia01">Sex · 01/01</a>
